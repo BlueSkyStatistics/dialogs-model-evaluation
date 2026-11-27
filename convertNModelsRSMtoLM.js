@@ -586,7 +586,7 @@ for (i in seq_along(bsky_selected_models)) {
                     placeholder: "rsmTolm",
                     extraction: "TextAsIs",
                     value: "rsmTolm",
-					style: "ml-3",
+					style: "ms-3",
                     type: "character",
                     allow_spaces: false,
 					width:"w-25",

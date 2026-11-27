@@ -236,7 +236,7 @@ BSkyLoadRefresh("{{dataset.name}}")
                     label: localization.en.level,
                     min: 0,
                     max: 1,
-                    style: "ml-3",
+                    style: "ms-3",
                     step: 0.05,
                     value: 0.95,
                     extraction: "NoPrefix|UseComma"
@@ -252,13 +252,13 @@ BSkyLoadRefresh("{{dataset.name}}")
                     false_value: "FALSE",
                 })
             },
-            label4: { el: new labelVar(config, { label: localization.en.label4, h: 8, style: "ml-2" }) },
+            label4: { el: new labelVar(config, { label: localization.en.label4, h: 8, style: "ms-2" }) },
             levelOfInterest: {
                 el: new comboBox(config, {
                     no: 'levelOfInterest',
                     label: localization.en.levelOfInterest,
                     multiple: false,
-                    style: "mt-1  ml-4 mb-3",
+                    style: "mt-1  ms-4 mb-3",
                     extraction: "NoPrefix|UseComma",
                     options: [],
                     default: ""
@@ -275,7 +275,7 @@ BSkyLoadRefresh("{{dataset.name}}")
                     false_value: "FALSE",
                 })
             },
-            label5: { el: new labelVar(config, { label: localization.en.label5, h: 8, style: "mt-1,ml-2" }) },
+            label5: { el: new labelVar(config, { label: localization.en.label5, h: 8, style: "mt-1,ms-2" }) },
         }
         const content = {
            // items: [objects.filterModels.el.content, objects.modelSelection.el.content, objects.label1.el.content, objects.label12.el.content, objects.label2.el.content, objects.label3.el.content, objects.colname.el.content ],
