@@ -342,7 +342,7 @@ BSkyFormat(as.data.frame(unclass(bsky_emm_df)), outputTableRenames = "Estimated 
                     type: "character",
                     placeholder: "e.g. seq(22, 42, by = 1)  (leave blank to auto-generate)",
                     extraction: "TextAsIs",
-                    style: "ml-5",
+                    style: "ms-5",
                 })
             },
 
@@ -365,7 +365,7 @@ BSkyFormat(as.data.frame(unclass(bsky_emm_df)), outputTableRenames = "Estimated 
                     type: "character",
                     placeholder: "e.g. seq(20, 40, by = 5)  (leave blank to auto-generate)",
                     extraction: "TextAsIs",
-					style: "ml-5",
+					style: "ms-5",
                 })
             },
 
@@ -388,7 +388,7 @@ BSkyFormat(as.data.frame(unclass(bsky_emm_df)), outputTableRenames = "Estimated 
                     type: "character",
                     placeholder: "e.g. 1, 2, 3  (leave blank to auto-generate)",
                     extraction: "TextAsIs",
-                    style: "ml-5",
+                    style: "ms-5",
                 })
             },
 
@@ -411,7 +411,7 @@ BSkyFormat(as.data.frame(unclass(bsky_emm_df)), outputTableRenames = "Estimated 
                     type: "character",
                     placeholder: "(leave blank to auto-generate)",
                     extraction: "TextAsIs",
-                    style: "ml-5",
+                    style: "ms-5",
                 })
             },
 
@@ -434,7 +434,7 @@ BSkyFormat(as.data.frame(unclass(bsky_emm_df)), outputTableRenames = "Estimated 
                     type: "character",
                     placeholder: "(leave blank to auto-generate)",
                     extraction: "TextAsIs",
-                   style: "ml-5",
+                   style: "ms-5",
                 })
             },
 
@@ -462,7 +462,7 @@ BSkyFormat(as.data.frame(unclass(bsky_emm_df)), outputTableRenames = "Estimated 
 					no: "showModelEquationChk",
                     bs_type: "valuebox",
                     //style: "mt-2 mb-3",
-					//style: "ml-5",
+					//style: "ms-5",
 					style: "mt-2",
                     extraction: "BooleanValue",
                     true_value: "TRUE",

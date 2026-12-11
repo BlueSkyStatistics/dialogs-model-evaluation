@@ -246,7 +246,7 @@ BSkyLoadRefresh("{{dataset.name}}")
                     placeholder: "",
                     extraction: "TextAsIs",
                     type: "character",
-                    style: "ml-4",
+                    style: "ms-4",
                     width: "w-50",
                     overwrite: "dataset",
                     value: ""
@@ -269,7 +269,7 @@ BSkyLoadRefresh("{{dataset.name}}")
                     label: Scoring.t('level'),
                     min: 0,
                     max: 1,
-                    style: "ml-3",
+                    style: "ms-3",
                     step: 0.0001,
                     value: 0.95,
                     extraction: "NoPrefix|UseComma"
@@ -285,13 +285,13 @@ BSkyLoadRefresh("{{dataset.name}}")
                     false_value: "FALSE",
                 })
             },
-            label4: { el: new labelVar(config, { label: Scoring.t('label4'), h: 8, style: "ml-2" }) },
+            label4: { el: new labelVar(config, { label: Scoring.t('label4'), h: 8, style: "ms-2" }) },
             levelOfInterest: {
                 el: new comboBox(config, {
                     no: 'levelOfInterest',
                     label: Scoring.t('levelOfInterest'),
                     multiple: false,
-                    style: "mt-1  ml-4 mb-3",
+                    style: "mt-1  ms-4 mb-3",
                     extraction: "NoPrefix|UseComma",
                     options: [],
                     default: ""
@@ -334,8 +334,8 @@ BSkyLoadRefresh("{{dataset.name}}")
                     dependant_objects: ["datasetNameForROC"]
                 })
             },
-            label5: { el: new labelVar(config, { label: Scoring.t('label5'), h: 8, style: "mt-1,ml-2" }) },
-            label6: { el: new labelVar(config, { label: Scoring.t('label6'), h: 8, style: "mt-1,ml-2" }) },
+            label5: { el: new labelVar(config, { label: Scoring.t('label5'), h: 8, style: "mt-1,ms-2" }) },
+            label6: { el: new labelVar(config, { label: Scoring.t('label6'), h: 8, style: "mt-1,ms-2" }) },
         }
         const content = {
             items: [objects.filterModels.el.content, objects.modelSelection.el.content, objects.label1.el.content, objects.label12.el.content, objects.label2.el.content, objects.label3.el.content, objects.colname.el.content, objects.conflevel.el.content, objects.level.el.content, objects.confusioncheck.el.content, objects.label4.el.content, objects.levelOfInterest.el.content,objects.rocCurves.el.content,objects.roctable.el.content, objects.label5.el.content,objects.saveRoctableToDataset.el.content, objects.label6.el.content,objects.datasetNameForROC.el.content],

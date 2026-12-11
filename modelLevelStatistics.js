@@ -163,7 +163,7 @@ require(rsm)
 					no: "showModelEquationChk",
                     bs_type: "valuebox",
                     //style: "mt-2 mb-3",
-					//style: "ml-5",
+					//style: "ms-5",
                     extraction: "BooleanValue",
                     true_value: "TRUE",
                     false_value: "FALSE",
