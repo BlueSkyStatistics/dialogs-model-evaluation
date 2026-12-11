@@ -77,7 +77,7 @@ print(knitr::kable(tmpbsky))
                     no: "conlevel",
                     label: confidenceInterval.t('conlevel'),
                     min: 0,
-                    style: "ml-2",
+                    style: "ms-2",
                     max: 1,
                     step: 0.05,
                     value: 0.95,
