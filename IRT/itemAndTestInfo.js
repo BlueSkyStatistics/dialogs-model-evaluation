@@ -51,6 +51,7 @@ class itemAndTestInfo extends baseModal {
             id: "itemAndTestInfo",
             label: localization.en.title,
             modalType: "one",
+            splitProcessing:false,
             RCode: `
 require(eRm);
 

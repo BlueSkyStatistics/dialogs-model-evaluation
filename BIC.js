@@ -76,6 +76,7 @@ class BIC extends baseModal {
             id: "BIC",
             label: localization.en.title,
             modalType: "one",
+            splitProcessing:false,
             RCode: `
             if ( "train" %in% class({{selected.modelselector1 | safe}}) )
             {

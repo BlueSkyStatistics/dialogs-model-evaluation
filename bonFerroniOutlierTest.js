@@ -85,6 +85,7 @@ class bonFerroniOutlierTest extends baseModal {
             id: "bonFerroniOutlierTest",
             label: localization.en.title,
             modalType: "one",
+            splitProcessing:false,
             RCode: `
 local(
 {

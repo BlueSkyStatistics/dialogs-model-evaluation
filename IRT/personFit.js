@@ -113,6 +113,7 @@ class personFit extends baseModal {
             id: "personFit",
             label: localization.en.title,
             modalType: "one",
+            splitProcessing:false,
             RCode: `
 require(eRm);
 

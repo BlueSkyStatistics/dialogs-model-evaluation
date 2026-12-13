@@ -106,6 +106,7 @@ class scoringSurvivalCL extends baseModal {
             id: "scoringSurvivalCL",
             label: localization.en.title,
             modalType: "one",
+            splitProcessing:false,
             RCode: `
 local(
 {

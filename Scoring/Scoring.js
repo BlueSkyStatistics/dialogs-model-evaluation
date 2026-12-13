@@ -126,6 +126,7 @@ class Scoring extends baseModal {
             id: "Scoring",
             label: localization.en.title,
             modalType: "one",
+            splitProcessing:false,
             RCode: `
 local(
 {

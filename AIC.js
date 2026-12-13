@@ -76,6 +76,7 @@ class AIC extends baseModal {
             id: "AIC",
             label: localization.en.title,
             modalType: "one",
+            splitProcessing:false,
             RCode: `
             if ( "train" %in% class({{selected.modelselector1 | safe}}) )
             {

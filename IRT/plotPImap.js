@@ -75,6 +75,7 @@ class plotPImap extends baseModal {
             id: "plotPImap",
             label: localization.en.title,
             modalType: "one",
+            splitProcessing:false,
             RCode: `
 require(eRm);
 

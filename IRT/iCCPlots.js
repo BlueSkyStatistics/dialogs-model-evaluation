@@ -178,6 +178,7 @@ class iCCPlots extends baseModal {
             id: "iCCPlots",
             label: localization.en.title,
             modalType: "one",
+            splitProcessing:false,
             RCode: `
 require(eRm);
 require(TAM);
