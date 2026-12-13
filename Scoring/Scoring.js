@@ -16,6 +16,7 @@ class Scoring extends baseModal {
             id: Scoring.dialogId,
             label: Scoring.t('title'),
             modalType: "one",
+            splitProcessing:false,
             RCode: `
 local(
 {

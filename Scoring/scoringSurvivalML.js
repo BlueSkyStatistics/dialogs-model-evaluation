@@ -16,6 +16,7 @@ class scoringSurvivalML extends baseModal {
             id: scoringSurvivalML.dialogId,
             label: scoringSurvivalML.t('title'),
             modalType: "one",
+            splitProcessing:false,
             RCode: `
 local(
 {

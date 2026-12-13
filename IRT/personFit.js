@@ -16,6 +16,7 @@ class personFit extends baseModal {
             id: personFit.dialogId,
             label: personFit.t('title'),
             modalType: "one",
+            splitProcessing:false,
             RCode: `
 require(eRm);
 

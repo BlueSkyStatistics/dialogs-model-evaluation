@@ -22,6 +22,7 @@ class BIC extends baseModal {
             id: BIC.dialogId,
             label: BIC.t('title'),
             modalType: "one",
+            splitProcessing:false,
             RCode: `
             if ( "train" %in% class({{selected.modelselector1 | safe}}) )
             {

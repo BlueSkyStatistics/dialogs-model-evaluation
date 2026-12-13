@@ -16,6 +16,7 @@ class itemAndTestInfo extends baseModal {
             id: itemAndTestInfo.dialogId,
             label: itemAndTestInfo.t('title'),
             modalType: "one",
+            splitProcessing:false,
             RCode: `
 require(eRm);
 

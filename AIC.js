@@ -22,6 +22,7 @@ class AIC extends baseModal {
             id: AIC.dialogId,
             label: AIC.t('title'),
             modalType: "one",
+            splitProcessing:false,
             RCode: `
             if ( "train" %in% class({{selected.modelselector1 | safe}}) )
             {

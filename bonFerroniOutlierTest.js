@@ -22,6 +22,7 @@ class bonFerroniOutlierTest extends baseModal {
             id: bonFerroniOutlierTest.dialogId,
             label: bonFerroniOutlierTest.t('title'),
             modalType: "one",
+            splitProcessing:false,
             RCode: `
 local(
 {

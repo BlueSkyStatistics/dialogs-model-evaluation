@@ -16,6 +16,7 @@ class iCCPlots extends baseModal {
             id: iCCPlots.dialogId,
             label: iCCPlots.t('title'),
             modalType: "one",
+            splitProcessing:false,
             RCode: `
 require(eRm);
 require(TAM);

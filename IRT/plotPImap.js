@@ -16,6 +16,7 @@ class plotPImap extends baseModal {
             id: plotPImap.dialogId,
             label: plotPImap.t('title'),
             modalType: "one",
+            splitProcessing:false,
             RCode: `
 require(eRm);
 

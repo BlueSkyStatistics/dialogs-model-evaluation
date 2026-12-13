@@ -16,6 +16,7 @@ class itemFit extends baseModal {
             id: itemFit.dialogId,
             label: itemFit.t('title'),
             modalType: "one",
+            splitProcessing:false,
             RCode: `
 require(eRm);
 require(TAM);
