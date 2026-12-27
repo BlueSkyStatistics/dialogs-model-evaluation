@@ -77,7 +77,7 @@ class pseudoRSquared extends baseModal {
             label: localization.en.title,
             modalType: "one",
             RCode: `
-BSkyFormat(pscl::pR2({{selected.modelselector1 | safe}}), singleTableOutputHeader ="pseudo-R2 measures")           
+BSkyFormat(BSkyPseudoR2({{selected.modelselector1 | safe}}), singleTableOutputHeader ="pseudo-R2 measures")           
 `,
             pre_start_r: JSON.stringify({
                 modelselector1: "BSkyGetAvailableModels(c(\"glm\",\"polr\",\"multinom\"), returnClassTrain = FALSE)",
